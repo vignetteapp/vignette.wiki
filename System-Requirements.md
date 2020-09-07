@@ -2,7 +2,7 @@ Holotrack is not really computationally expensive, however, it does require some
 
 - Windows 10 20H1/20H2 or above / any sane Linux OS with 4.x kernel or above.
 - A x86 Quad core CPU or higher (AMD Ryzen 3 would suffice!)
-- A OpenGL ES 3.0 compatible GPU (AMD Vega 8/11 is OpenGL 4.6, you should be able to run this properly).
+- A OpenGL 3.0 compatible GPU (AMD Vega 8/11 is OpenGL 4.6, you should be able to run this properly).
 - At least 2GB RAM.
 - At least 16GB Space.
 - A webcam with 1080p resolution at 30fps or higher.
