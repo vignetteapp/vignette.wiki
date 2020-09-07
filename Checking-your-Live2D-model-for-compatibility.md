@@ -11,7 +11,7 @@ Some programs like VTube Studio or FaceRig introduces non-standard extensions to
 
 ## Motions should be built in 
 
-Programs like VTube studio do not map custom animations or motions in the model, however, we would like to prevent supporting such case as pointed in Consideration #2. 
+Programs like VTube studio have custom animations that are not hardlinked to the model, we would like to prevent supporting such case as pointed in Consideration #2. 
 
 As much as possible, if you want your motions, bake it to your model as per standard Cubism model creation standard.
 
