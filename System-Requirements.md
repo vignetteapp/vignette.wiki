@@ -13,3 +13,7 @@ While this requirements is non-exhaustive, we will try to keep in touch if we su
 ## Will you support Apple hardware?
 
 **No.** Inasmuch we want to, there will be a lot of commitment and money involved, plus the team is not really invested of being rejected by Apple because we don't follow their "guidelines". However, should priorities change, we will provide Apple builds. 
+
+## ARM support
+
+There is ARM support in the horizon as the trend of ARM devices rises - we would gladly support the architecture once demand for it rises.
