@@ -1,7 +1,7 @@
-If you are looking forward to using your Live2D model for Holotrack, there is a lot of considerations before it works on the program. We have spent a great deal of research on how these models are usually done, so we would narrow it down to these considerations:
+If you are looking forward to using your Live2D model for Vignette, there is a lot of considerations before it works on the program. We have spent a great deal of research on how these models are usually done, so we would narrow it down to these considerations:
 
 
-## Holotrack only takes in standard parameter names
+## Vignette only takes in standard parameter names
 
 As we use the standard parameters defined in Cubism SDK 3.0 and above. Your model must use these parameter names otherwise, the parameters will not be tracked and your model will not reflect the tracking data.
 
